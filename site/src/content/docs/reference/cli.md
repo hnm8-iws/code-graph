@@ -22,6 +22,9 @@ codegraph affected [files...]     # Find test files affected by changes
 codegraph serve --mcp             # Start MCP server
 ```
 
+Skill-aware agents can use the standalone CLI without MCP by loading
+[`skills/codegraph-cli/SKILL.md`](https://github.com/colbymchenry/codegraph/blob/main/skills/codegraph-cli/SKILL.md).
+
 ## Query commands
 
 `query`, `callers`, `callees`, and `impact` all accept `--json` for machine-readable output.
